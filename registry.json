@@ -1,0 +1,4 @@
+{
+    "production_model": "models/model_new.pkl",
+    "f1_score" : 0.85
+}
